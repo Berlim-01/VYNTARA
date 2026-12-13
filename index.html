@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="VYNTARA — música, anime, tecnologia, conversas e conexões.">
+  <title>VYNTARA — Seu mundo, suas conexões</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="JEFFEWX início"><span class="brand-mark">J</span><span>VYNTARA<span class="red">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio" class="active">INÍCIO</a><a href="#musica">MÚSICA</a><a href="#anime">ANIME</a>
+      <a href="#horarios">HORÁRIOS</a><a href="#chat">CONVERSA</a><a href="#historia">MINHA HISTÓRIA</a>
+    </nav>
+    <a class="insta-link" href="https://www.instagram.com/jeffeewx/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="pulse"></span> UM UNIVERSO DE CONEXÕES // ONLINE</p>
+        <h1>VYN<span class="red">TARA</span></h1>
+        <p class="hero-sub">SEU MUNDO. SUAS CONEXÕES.</p>
+        <p class="hero-copy">Entre edits, games, código, música e pessoas que aparecem pelo caminho. Esse é meu espaço.</p>
+        <div class="hero-actions"><a class="button button-red" href="#historia">CONHEÇA MINHA HISTÓRIA <span>↘</span></a><a class="button button-ghost" href="#chat">TROCAR IDEIA</a></div>
+      </div>
+      <div class="hero-index"><span>01 / 06</span><span>ÁGUA • MEMÓRIAS • FUTURO</span></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div><p class="eyebrow">[ BEM-VINDO AO MEU UNIVERSO ]</p><h2>Não é sobre ter<br><span class="outline">tudo pronto.</span></h2></div>
+      <p class="intro-text">É sobre começar, errar, aprender, conhecer gente nova e continuar construindo. Aqui você encontra um pouco do que eu curto e da caminhada até aqui.</p>
+    </section>
+
+    <section class="quick-grid section-wrap">
+      <a class="quick-card" href="#musica"><span class="card-no">01</span><span class="quick-icon">♫</span><h3>PLAYLIST</h3><p>Som para acompanhar a caminhada.</p><span class="arrow">↗</span></a>
+      <a class="quick-card" href="#anime"><span class="card-no">02</span><span class="quick-icon">◉</span><h3>ANIME ZONE</h3><p>Um canto para encontrar o que assistir.</p><span class="arrow">↗</span></a>
+      <a class="quick-card" href="#horarios"><span class="card-no">03</span><span class="quick-icon">◷</span><h3>WORLD CLOCK</h3><p>O horário em vários cantos do mundo.</p><span class="arrow">↗</span></a>
+      <a class="quick-card" href="#chat"><span class="card-no">04</span><span class="quick-icon">⌁</span><h3>CONEXÕES</h3><p>Conheça pessoas e troque uma ideia.</p><span class="arrow">↗</span></a>
+    </section>
+
+    <section class="feature-section section-wrap" id="musica">
+      <div class="section-heading"><div><p class="eyebrow">[ 02 — SOUNDTRACK ]</p><h2>MINHA <span class="red">MÚSICA</span></h2></div><span class="side-note">APERTE O PLAY // SINTA A VIBE</span></div>
+      <div class="music-layout">
+        <div class="music-art"><div class="vinyl"><div></div></div><span class="art-caption">JEFFEWX RADIO<br>PERSONAL MIX</span></div>
+        <div class="music-panel"><p class="mono red">PLAYER / YOUTUBE</p><h3>O som não pode parar.</h3><p class="muted">Cole um link de música ou playlist do YouTube para tocar aqui no site.</p>
+          <form id="musicForm" class="inline-form"><input id="musicUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." aria-label="Link do YouTube" required><button class="button button-red" type="submit">CARREGAR ↗</button></form>
+          <div id="musicPlayer" class="embed-box empty-state">Seu player aparece aqui quando você adicionar um link.</div>
+          <p class="tiny">Use links oficiais de músicas e playlists. O player respeita as opções de incorporação do YouTube.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-section anime-section" id="anime">
+      <div class="section-wrap">
+        <div class="section-heading"><div><p class="eyebrow">[ 03 — ANIME ROOM ]</p><h2>HORA DO <span class="red">ANIME</span></h2></div><span class="side-note">PAUSA NA REALIDADE</span></div>
+        <div class="anime-card">
+          <div class="anime-visual"><div class="anime-symbol">アニメ</div><div class="anime-stamp">OTAKU<br>MODE</div></div>
+          <div class="anime-info"><p class="mono red">PLUTO TV • GUIA OFICIAL</p><h3>Seu próximo episódio começa aqui.</h3><p class="muted">A Pluto TV permite assistir gratuitamente pelo navegador, mas não oferece autorização geral para incorporar o player em sites de terceiros. Por isso, este painel mantém o acesso oficial sem tentar contornar as proteções da plataforma.</p><a class="button button-red" href="https://pluto.tv/br" target="_blank" rel="noreferrer">ABRIR PLUTO TV ↗</a><p class="tiny">A disponibilidade de canais e animes pode variar por região e catálogo.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-section section-wrap" id="horarios">
+      <div class="section-heading"><div><p class="eyebrow">[ 04 — WORLD TIME ]</p><h2>O MUNDO <span class="red">NÃO PARA</span></h2></div><span class="side-note">HORAS LOCAIS EM TEMPO REAL</span></div>
+      <div class="clock-grid" id="clockGrid">
+        <article class="clock-card" data-zone="America/Sao_Paulo" data-place="BRASIL" data-city="São Paulo"><span>BR / UTC−3</span><strong>--:--:--</strong><small>São Paulo</small></article>
+        <article class="clock-card" data-zone="America/New_York" data-place="ESTADOS UNIDOS" data-city="Nova York"><span>US / EAST</span><strong>--:--:--</strong><small>Nova York</small></article>
+        <article class="clock-card" data-zone="Europe/London" data-place="REINO UNIDO" data-city="Londres"><span>UK / GMT</span><strong>--:--:--</strong><small>Londres</small></article>
+        <article class="clock-card" data-zone="Europe/Paris" data-place="FRANÇA" data-city="Paris"><span>FR / CET</span><strong>--:--:--</strong><small>Paris</small></article>
+        <article class="clock-card" data-zone="Asia/Tokyo" data-place="JAPÃO" data-city="Tóquio"><span>JP / JST</span><strong>--:--:--</strong><small>Tóquio</small></article>
+        <article class="clock-card" data-zone="Asia/Seoul" data-place="COREIA DO SUL" data-city="Seul"><span>KR / KST</span><strong>--:--:--</strong><small>Seul</small></article>
+      </div>
+    </section>
+
+    <section class="feature-section chat-section" id="chat">
+      <div class="section-wrap">
+        <div class="section-heading"><div><p class="eyebrow">[ 05 — OPEN CHANNEL ]</p><h2>BORA <span class="red">CONVERSAR?</span></h2></div><span class="side-note">GENTE DE TODO CANTO</span></div>
+        <div class="chat-shell">
+          <div class="chat-top"><span><i class="pulse"></i> SALA GERAL</span><span id="chatStatus">MODO DEMONSTRAÇÃO</span></div>
+          <div class="chat-messages" id="chatMessages"><div class="system-message">Bem-vindo ao canal. Configure o Firebase para conversar em tempo real com outras pessoas.</div></div>
+          <form id="chatForm" class="chat-compose"><input id="chatName" maxlength="22" placeholder="Seu apelido" aria-label="Seu apelido" required><input id="chatInput" maxlength="300" placeholder="Manda sua mensagem..." aria-label="Mensagem" required><button type="submit" aria-label="Enviar mensagem">➤</button></form>
+          <p class="tiny chat-note">Demonstração local: mensagens ficam apenas nesta tela. Para chat público real, configure o Firebase seguindo o README. Não compartilhe dados pessoais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section section-wrap" id="historia">
+      <div class="section-heading"><div><p class="eyebrow">[ 06 — THE JOURNEY ]</p><h2>MINHA <span class="red">TRAJETÓRIA</span></h2></div><span class="side-note">EM CONSTRUÇÃO, COMO EU</span></div>
+      <div class="story-lead"><p class="mono red">ARQUIVO PESSOAL // CRIADO POR JEFFEWX</p><h3>Eu ainda não cheguei<br>onde quero. <span>Mas olha<br>o tanto que já caminhei.</span></h3><p class="muted">Minha história não foi uma linha reta. Foi feita de fases, tentativas, projetos que deram certo e outros que viraram aprendizado — e de muita gente que cruzou meu caminho.</p></div>
+      <div class="timeline">
+        <article><span class="year">ANTES DE 2022</span><div><h4>O COMEÇO NOS EDITS</h4><p>Comecei editando anime e fazendo edits. Foi ali que fui descobrindo a criatividade, o ritmo das cenas e a vontade de criar conteúdo.</p></div></article>
+        <article><span class="year">2022</span><div><h4>UMA NOVA FASE: FREE FIRE</h4><p>Entrei na fase de Free Fire, criando e vivendo o universo dos games. Mais uma etapa para experimentar, aprender e conhecer pessoas.</p></div></article>
+        <article><span class="year">DEPOIS</span><div><h4>VÍDEOS PARA O YOUTUBE</h4><p>Comecei a fazer vídeos simples para o YouTube. Sem grandes produções: só vontade de publicar, testar ideias e evoluir.</p></div></article>
+        <article><span class="year">2024</span><div><h4>DE VOLTA À EDIÇÃO</h4><p>Voltei a editar em 2024. A edição continuou sendo uma forma de colocar minhas ideias no mundo e desenvolver meu próprio estilo.</p></div></article>
+        <article><span class="year">2025</span><div><h4>MEU PRIMEIRO NEGÓCIO</h4><p>Comecei meu pequeno negócio. Ele acabou falindo — faz parte kkkkk. Mesmo assim, ficou a experiência de tentar empreender e aprender na prática.</p></div></article>
+        <article><span class="year">AGORA</span><div><h4>TECNOLOGIA, AMIZADES E NOVAS IDEIAS</h4><p>Hoje sou programador e hacker ético, sigo aprendendo, criando e fazendo conexões. Tenho muitos amigos e gosto de conhecer pessoas de qualquer canto.</p></div></article>
+        <article class="future"><span class="year">O FUTURO</span><div><h4>O PRÓXIMO CAPÍTULO</h4><p>Quero me tornar streamer, inspirado na energia de criadores como o LOUD Coringa. Meu sonho é fazer lives de games, conteúdos IRL e construir uma comunidade com a minha cara.</p></div></article>
+      </div>
+      <div class="story-end"><span>CONTINUA...</span><p>O próximo capítulo ainda está sendo escrito.</p></div>
+    </section>
+
+    <section class="final-cta"><p class="eyebrow">[ FIM DA TRANSMISSÃO? ]</p><h2>AS PORTAS ESTÃO<br><span class="red">ABERTAS.</span></h2><p>Chega junto, troca uma ideia e acompanha os próximos capítulos.</p><a class="button button-red" href="https://www.instagram.com/jeffeewx/" target="_blank" rel="noreferrer">ME ENCONTRA NO INSTAGRAM ↗</a></section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">J</span><span>VYNTARA<span class="red">.</span></span></a><span>FEITO POR MIM, EM CONSTANTE EVOLUÇÃO.</span><span>© <span id="year"></span> VYNTARA</span></footer>
+  <script src="script.js"></script>
+  <!-- Para ativar o chat real: configure Firebase e siga o README.md. -->
+</body></html>
